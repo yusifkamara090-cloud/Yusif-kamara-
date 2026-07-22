@@ -1,0 +1,14 @@
+<header>
+  <h1>YUSIF classic shoes</h1>
+<nav>
+  <a herf="#home">Home</a>
+  <a herf="#products">Products</a>
+  <a herf="#about">About"</a>
+  <a herf="#contact">Contact</a>
+  </nave>
+</header>
+
+<section id="home">
+  <h2>premium footwear for every occasion</h2>
+  <a herf="https://wa.me/23232743699">Order on whatsApp</a>
+</section>

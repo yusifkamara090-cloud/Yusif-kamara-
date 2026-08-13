@@ -1,14 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUSIF Classic Shoes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: #fff;
+        }
+
+        header {
+            background: #000;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: gold;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+                        url('https://images.unsplash.com/photo-1549298916-b41d501d3772');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background: gold;
+            color: #000;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #fff;
+        }
+
+        .section {
+            padding: 60px 50px;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 30px;
+            color: gold;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
 <header>
-  <h1>YUSIF classic shoes</h1>
-<nav>
-  <a herf="#home">Home</a>
-  <a herf="#products">Products</a>
-  <a herf="#about">About"</a>
-  <a herf="#contact">Contact</a>
-  </nave>
+    <h1>YUSIF</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Collection</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
 </header>
 
-<section id="home">
-  <h2>premium footwear for every occasion</h2>
-  <a herf="https://wa.me/23232743699">Order on whatsApp</a>
+<section class="hero">
+    <div>
+        <h2>Classic Style. Modern Confidence.</h2>
+        <p>Step into elegance with YUSIF Classic Shoes</p>
+        <button class="btn">Shop Now</button>
+    </div>
 </section>
+
+<section class="section">
+    <h2>Our Collection</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6" alt="shoe">
+            <h3>Luxury Leather</h3>
+            <p>Premium handcrafted design</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1528701800489-20be3c9e9b1b" alt="shoe">
+            <h3>Urban Classic</h3>
+            <p>Perfect for everyday style</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1582582429416-2f4e0d7b2c89" alt="shoe">
+            <h3>Executive Fit</h3>
+            <p>Sharp look for professionals</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Why Choose YUSIF?</h2>
+    <p>✔ High Quality Materials<br>
+       ✔ Affordable Luxury<br>
+       ✔ Designed for Comfort & Style</p>
+</section>
+
+<footer>
+    <p>© 2026 YUSIF Classic Shoes | Designed with style</p>
+</footer>
+
+</body>
+</html>
